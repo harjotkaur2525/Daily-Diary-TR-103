@@ -1,0 +1,19 @@
+Day 15 – 21 July 2026 (Tuesday)
+Topic: AWS Academy Learning Modules
+
+Topics covered:
+
+I studied the AWS Academy course modules and revised the cloud computing fundamentals and AWS services covered during the training.
+
+I strengthened my understanding of cloud infrastructure, AWS services, resource management, cloud security and the basic functioning of cloud-based applications.
+
+I also revised important AWS services such as EC2, S3 and IAM.
+
+AWS CLI commands and their uses:
+Command                          	Use
+aws --version                    	Checks the AWS CLI installation.
+aws sts get-caller-identity      	Checks the current AWS identity.
+aws ec2 describe-instances	      Displays EC2 instance details.
+aws s3 ls	                        Lists S3 buckets.
+aws iam list-users	              Lists IAM users.
+aws iam list-groups	              Lists IAM groups.
