@@ -1,0 +1,44 @@
+Day 11 – 14 July 2026 (Tuesday)
+Topic: Git and GitHub – Version Control and Repository Management
+
+Topics covered:
+
+I learned the fundamentals of Git as a Distributed Version Control System (DVCS) and understood the difference between Git and GitHub.
+
+I created local and remote repositories and learned how to connect them.
+
+I studied important Git operations, including Fork, Clone, Branching, Editing Files, Commit, Push, Pull Request and Merge.
+
+I practised creating and managing different branches and understood how developers can work on separate features without affecting the main branch.
+
+I also worked on modifying a TechNova website using a feature branch, merging changes into the main branch, creating Pull Requests and checking repository commit history.
+
+Additionally, I learned about Git Submodules and the Fork and Sync workflow.
+
+Common Git commands and their uses:
+Command	                  Use
+git --version	            Checks the installed Git version.
+git config	              Configures Git settings.
+git init	                Initializes a new local repository.
+git clone	                Copies a remote repository to the local system.
+git status               	Displays the current repository status.
+git add	                  Adds modified files to the staging area.
+git commit              	Saves staged changes in the repository history.
+git push	                Uploads local commits to a remote repository.
+git pull	                Downloads and integrates remote changes.
+git fetch	                Downloads remote updates without merging them.
+git remote               	Manages remote repository connections.
+git branch	              Displays or manages branches.
+git switch              	Switches between branches.
+git merge	                Combines changes from one branch into another.
+git log	                  Displays commit history.
+git diff	                Shows differences between file versions.
+git submodule add        	Adds another Git repository as a submodule.
+
+Branch management syntax:
+git branch branch-name
+git switch branch-name
+git switch -c branch-name
+git merge branch-name
+
+Use: These commands create, switch and merge branches during collaborative development.
