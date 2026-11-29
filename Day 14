@@ -1,0 +1,19 @@
+Week 4 – AWS Cloud Adoption, CI/CD and Jenkins
+Day 14 – 20 July 2026 (Monday)
+Topic: AWS EC2 and Cloud Adoption Framework
+
+Topics covered:
+
+I created an Amazon EC2 instance on AWS and learned about its role in providing virtual computing resources.
+
+I also studied the AWS Cloud Adoption Framework (CAF), which helps organizations plan and manage their transition to cloud computing.
+
+I understood that cloud adoption involves preparing business processes, people, technology and operations when moving infrastructure and applications to the cloud.
+
+AWS commands and their uses:
+Command	                              Use
+aws --version                        	Checks the AWS CLI version.
+aws sts get-caller-identity	          Displays the configured AWS account identity.
+aws ec2 describe-instances	          Displays EC2 instance information.
+aws ec2 describe-regions	            Lists AWS Regions.
+aws ec2 describe-availability-zones	  Displays Availability Zones.
