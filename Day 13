@@ -1,0 +1,45 @@
+Day 13 – 16 July 2026 (Thursday)
+Topic: Docker Fundamentals, Docker Hub and Containerization
+
+Topics covered:
+
+I learned the fundamentals of Docker and containerization and understood how containers help applications run consistently across different environments.
+
+I pulled the Hello World image from Docker Hub for practical learning and explored running an Ubuntu container on Windows using WSL2.
+
+I also studied the role of Docker Engine and Docker CLI and understood how Docker manages images and containers.
+
+During the practical session, I created sample website projects using Docker and learned the basic process of containerizing applications.
+
+Common Docker commands and their uses:
+Command                    	Use
+docker --version          	Checks the Docker version.
+docker info                	Displays Docker system details.
+docker pull	                Downloads an image from Docker Hub.
+docker images              	Displays available Docker images.
+docker image ls            	Lists downloaded Docker images.
+docker run	                Creates and starts a container.
+docker ps                  	Lists running containers.
+docker ps -a	              Lists all containers.
+docker start	              Starts a stopped container.
+docker stop	                Stops a running container.
+docker restart	            Restarts a container.
+docker exec	                Executes a command inside a running container.
+docker logs                	Displays container logs.
+docker rm	                  Removes a container.
+docker rmi	                Removes a Docker image.
+
+Container management syntax:
+docker run -it IMAGE_NAME
+docker run -d IMAGE_NAME
+docker exec -it CONTAINER_NAME bash
+docker stop CONTAINER_NAME
+docker start CONTAINER_NAME
+docker logs CONTAINER_NAME
+
+
+Use of WSL commands:
+Command              	Use
+wsl --install	        Installs Windows Subsystem for Linux.
+wsl --list --verbose	Displays installed Linux distributions and their WSL versions.
+wsl --status	        Displays WSL configuration information.
