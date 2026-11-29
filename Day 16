@@ -1,0 +1,42 @@
+Day 16 – 22 July 2026 (Wednesday)
+Topic: CI/CD Fundamentals and DevOps Lifecycle
+
+Topics covered:
+
+I learned about CI/CD, which stands for Continuous Integration and Continuous Delivery/Deployment.
+
+I understood how CI/CD automates the process of building, testing and deploying software applications.
+
+I studied the main stages of a CI/CD pipeline:
+1. Development – Writing and modifying application code.
+2. Build – Preparing the application for execution.
+3. Testing – Checking the application for errors.
+4. Deployment/Release – Making the application available to users.
+I also learned about the challenges of manual deployment, including time consumption, repetitive work and human errors.
+
+I explored three important development environments:
+- Development Environment: Used for writing and modifying code.
+- Staging Environment: Used for testing before production.
+- Production Environment: Used for the live application.
+I studied different deployment strategies:
+- Blue-Green Deployment: Maintains two environments and switches traffic to the updated environment.
+- Canary Deployment: Releases the updated application to a small group of users before a full release.
+- Rolling Deployment: Updates application servers gradually.
+Additionally, I learned the DevOps lifecycle and CAMS principles: Culture, Automation, Measurement and Sharing.
+
+Git commands and their uses in CI/CD:
+Command	            Use
+git status	        Checks the repository status.
+git add	            Stages modified files.
+git commit        	Saves code changes in Git history.
+git push          	Uploads changes to the remote repository.
+git pull          	Synchronizes the local repository with remote changes.
+
+CI/CD concepts covered:
+Concept	                      Purpose
+Continuous Integration	      Frequently integrates and validates code changes.
+Continuous Delivery	          Keeps tested software ready for release.
+Continuous Deployment	        Automatically deploys changes after successful checks.
+Automated Build	              Builds the application automatically.
+Automated Testing            	Checks application functionality.
+Deployment	                  Releases the application into an environment.
