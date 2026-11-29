@@ -1,0 +1,26 @@
+Day 7 – 8 July 2026 (Wednesday)
+Topic: AWS Global Infrastructure and Cloud Services
+
+Topics covered:
+
+I explored the AWS Management Console and learned about the components of AWS Global Infrastructure.
+
+I studied:
+- Regions: Geographical areas where AWS provides its services.
+- Availability Zones: Isolated locations within an AWS Region.
+- Data Centres: Physical facilities containing servers and networking equipment.
+- Local Zones: AWS infrastructure located closer to specific population centres.
+I learned about AWS pricing factors, including Compute, Storage and Data Transfer, and understood the Pay-as-You-Go pricing model.
+
+I was introduced to important AWS services:
+AWS service	Use
+EC2	Provides virtual servers.
+S3	Provides cloud object storage.
+RDS	Provides managed relational databases.
+Lambda	Executes code without managing servers.
+CloudFront	Delivers content through a global network.
+Outposts	Provides AWS infrastructure at customer locations.
+
+I also studied the Shared Responsibility Model, Auto Scaling, High Availability, Fault Tolerance, Disaster Recovery, Multi-AZ and Multi-Region deployments.
+
+I created an AWS account and explored the Management Console, selected Regions and their Availability Zones.
