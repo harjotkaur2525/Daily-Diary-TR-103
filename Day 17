@@ -1,0 +1,44 @@
+Day 17 – 23 July 2026 (Thursday)
+Topic: Jenkins, Freestyle Projects and Pipeline Jobs
+
+Topics covered:
+
+I learned about Jenkins, an open-source automation server used to automate software development and deployment processes.
+
+I understood how GitHub and Jenkins work together. GitHub stores the source code, while Jenkins monitors the repository and performs automated build and deployment tasks based on configured triggers.
+
+I learned about Jenkins Freestyle Projects and Pipeline Jobs.
+
+I also studied Groovy, the scripting language used to define Jenkins Pipeline scripts.
+
+I learned about Jenkinsfiles, which contain pipeline instructions and are generally stored in the root directory of a project repository.
+
+Jenkins concepts and their uses:
+Concept                            	Use
+Jenkins Dashboard                  	Provides an interface for managing Jenkins tasks.
+Freestyle Project	                  Creates a basic automation job.
+Pipeline Job	                      Automates multiple stages of a software workflow.
+Jenkinsfile	                        Stores pipeline instructions as code.
+Groovy	                            Defines Jenkins pipeline scripts.
+Agent	                              Specifies where pipeline tasks execute.
+Stage                              	Divides a pipeline into separate sections.
+Steps                              	Contains the operations performed in a stage.
+
+Jenkins pipeline syntax and their uses:
+Syntax                             	Use
+pipeline                          	Defines the complete pipeline.
+agent	                              Specifies the execution environment.
+stages                            	Groups the pipeline stages.
+stage                              	Defines an individual pipeline stage.
+steps	                              Defines commands to execute.
+script                            	Allows execution of scripted Groovy code.
+echo                              	Displays messages in the Jenkins console.
+
+Jenkins service commands :
+Command                            	Use
+sudo systemctl status jenkins      	Checks the Jenkins service status.
+sudo systemctl start jenkins      	Starts Jenkins.
+sudo systemctl stop jenkins	        Stops Jenkins.
+sudo systemctl restart jenkins	    Restarts Jenkins.
+sudo systemctl enable jenkins	      Enables Jenkins to start automatically.
+java -version                      	Checks the installed Java version.
