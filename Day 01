@@ -1,0 +1,44 @@
+Week 1 – Introduction to Cloud Computing, Linux and Web Hosting
+Day 1 – 30 June 2026 (Tuesday)
+Topic: Introduction to Cloud Computing and DevOps
+
+Topics covered:
+
+I learned the fundamentals of Cloud Computing and DevOps. I studied the evolution of computing and understood the differences between four types of computing:
+1. Standalone Computing: A single computer works independently without depending on another computer.
+2. Client-Server Computing: A client requests services or resources from a server, and the server processes the request and sends a response.
+3. Distributed Computing: Multiple computers work together over a network and share processing tasks.
+4. Cloud Computing: Computing resources such as servers, storage and databases are provided over the internet whenever required.
+I also explored different cloud service providers, including AWS, Microsoft Azure, Google Cloud Platform (GCP), IBM Cloud and Jio Cloud.
+
+I was introduced to DevOps and project management tools such as Slack, Jira, Asana, Trello, Bitbucket, GitLab and Vercel. I understood their purpose in communication, collaboration, project management and application deployment.
+
+Basic cloud workflow:
+User
+  |
+  v
+Internet
+  |
+  v
+Cloud
+  |
+  v
+Application
+  |
+  v
+Database
+  
+Tools explored:
+
+Tool	               Purpose
+AWS                	Cloud services
+Azure             	Microsoft's cloud platform
+GCP	                Google's cloud platform
+IBM Cloud	          Cloud infrastructure and services
+Vercel            	Website deployment and hosting
+Slack             	Team communication
+Jira	              Project and task management
+Trello            	Task management using boards
+Asana             	Project management
+Bitbucket         	Git repository hosting
+GitLab	            Repository and DevOps platform
