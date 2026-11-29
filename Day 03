@@ -1,0 +1,56 @@
+Day 3 – 2 July 2026 (Thursday)
+Topic: Linux File Permissions, Web Servers and File Manager Application
+
+Topics covered:
+
+-> I learned about Linux file permissions and how access is controlled for three categories of users: Owner, Group and Others.
+
+-> I studied three permission types:
+     1. Read (r): Allows users to view file contents.
+     2. Write (w): Allows users to modify files.
+     3. Execute (x): Allows users to execute files or access directories.
+-> I learned how to use the chmod command to modify permissions and the chown command to change file ownership.
+
+-> I also studied common website errors, including 403 Forbidden and 404 Not Found, and understood the importance of the index.html file.
+
+-> I explored Apache, Nginx and XAMPP as web server technologies.
+
+During practical work, I created and deployed a File Manager interface on Vercel and worked on a File Manager application using Node.js, Express and Multer. I learned about file upload, download and deletion functionality.
+
+Linux permission commands:
+Command	              Use
+ls -l	                Displays file permissions, ownership and other details.
+chmod                	Changes file and directory permissions.
+chown                	Changes file or directory ownership.
+sudo chmod	          Changes permissions using administrative privileges.
+sudo chown	          Changes ownership using administrative privileges.
+
+Permission syntax:
+1. chmod 755 filename
+- 7 (Owner): Read + Write + Execute
+- 5 (Group): Read + Execute
+- 5 (Others): Read + Execute
+2. chmod 644 filename
+- 6 (Owner): Read + Write
+- 4 (Group): Read only
+- 4 (Others): Read only
+3. chmod u+x filename
+- u = User (Owner)
+- + = Add permission
+- x = Execute
+
+Node.js and npm commands:
+Command	                Use
+node -v	                Checks the installed Node.js version.
+npm -v	                Checks the installed npm version.
+npm init -y	            Initializes a Node.js project with default settings.
+npm install express	    Installs the Express framework.
+npm install multer	    Installs Multer for handling file uploads.
+node server.js	        Runs the Node.js application.
+
+Vercel commands:
+Command                  	Use
+npm install -g vercel	    Installs the Vercel command-line tool globally.
+vercel login	            Logs into a Vercel account through the terminal.
+vercel	                  Deploys a project using the Vercel CLI.
+vercel --prod            	Deploys a production version of a project.
