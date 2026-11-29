@@ -1,0 +1,54 @@
+Day 4 – 3 July 2026 (Friday)
+Topic: DNS, HTTP/HTTPS, FTP, Apache, Nginx and Vercel Deployment
+
+Topics covered:
+
+I learned how websites work and how domain names, DNS, name servers and web servers communicate with one another.
+
+I studied HTTP and HTTPS and understood the importance of SSL/TLS certificates in providing secure and encrypted communication.
+
+I explored FTP accounts and WinSCP for transferring and managing website files remotely.
+
+I installed and configured Apache and Nginx web servers on Linux. I also explored Vercel CLI and learned how to deploy and update local projects directly through the terminal.
+
+Additionally, I learned website search techniques such as the site: search operator and XML sitemaps.
+
+Networking commands:
+Command          	Use
+ip addr	          Displays network interfaces and IP addresses.
+hostname -I	      Displays the system's IP address.
+ping	            Checks connectivity between systems.
+nslookup         	Checks DNS resolution for a domain.
+curl	            Transfers data from a URL.
+curl -I          	Displays HTTP response headers.
+
+Apache commands:
+Command	                            Use
+sudo apt install apache2	          Installs the Apache web server.
+sudo systemctl start apache2	      Starts the Apache service.
+sudo systemctl status apache2	      Checks the Apache service status.
+sudo systemctl restart apache2	    Restarts Apache.
+sudo systemctl enable apache2	      Enables Apache to start automatically during boot.
+
+Nginx commands:
+Command	                            Use
+sudo apt install nginx	            Installs the Nginx web server.
+sudo systemctl start nginx	        Starts the Nginx service.
+sudo systemctl status nginx	        Checks the Nginx service status.
+sudo systemctl restart nginx       	Restarts Nginx.
+
+FTP commands:
+Command                            	Use
+ftp hostname                      	Connects to an FTP server.
+put filename                      	Uploads a file to the FTP server.
+get filename	                      Downloads a file from the FTP server.
+ls	                                Lists files on the FTP server.
+pwd	                                Displays the current remote directory.
+bye                                	Exits the FTP session.
+
+Vercel commands:
+Command                             	Use
+npm install -g vercel                	Installs Vercel CLI.
+vercel login	                        Authenticates the user.
+vercel                              	Deploys the local project.
+vercel --prod	                        Publishes the production deployment.
