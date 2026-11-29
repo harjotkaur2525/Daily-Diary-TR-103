@@ -1,0 +1,27 @@
+Day 9 – 10 July 2026 (Friday)
+Topic: AWS IAM – Identity and Access Management
+
+Topics covered:
+
+I learned about AWS Identity and Access Management (IAM), which is used to manage secure access to AWS resources.
+
+I studied IAM Users, Groups, Roles and Policies and understood how permissions are assigned to control access.
+
+I learned different methods of assigning permissions, including attaching policies directly to users and assigning users to groups with predefined permissions.
+
+I studied the Principle of Least Privilege, which means providing users only the permissions required to perform their tasks.
+
+I also learned about security credentials, Multi-Factor Authentication (MFA), secure login practices and security threats such as Keyloggers and Brute-Force Attacks.
+
+I explored enabling MFA to improve AWS account security.
+
+AWS IAM CLI commands:
+Command                                    	Use
+aws iam list-users                        	Lists IAM users in the AWS account.
+aws iam list-groups	                        Displays IAM groups.
+aws iam list-roles	                        Lists IAM roles.
+aws iam get-user	                          Retrieves details of an IAM user.
+aws iam list-attached-user-policies	        Displays policies attached to a user.
+aws sts get-caller-identity	                Displays the current AWS account and identity.
+
+These are related AWS CLI references; your uploaded notes record the IAM operations primarily through the AWS Management Console.
