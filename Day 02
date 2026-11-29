@@ -1,0 +1,37 @@
+Day 2 – 1 July 2026 (Wednesday)
+Topic: Linux Installation, Ubuntu, File System and Basic Commands
+
+Topics covered:
+
+-> I learned about different operating systems such as Linux, Windows, macOS, Android and iOS. I also studied different software distribution models, including Open Source, Freeware and Proprietary Software.
+
+-> I installed Ubuntu using VirtualBox and understood the difference between bare-metal installation and virtual installation.
+
+-> I learned about hypervisors, which allow multiple operating systems to run on the same physical computer using virtual machines.
+
+-> I explored the Linux directory structure:
+
+Directory    	Purpose
+/	            Root directory
+/home	        User files
+/etc	        Configuration files
+/usr	        User applications and utilities
+/var	        Logs and variable data
+/bin        	Essential commands
+
+-> I also learned about Windows file systems FAT32 and NTFS, partition styles MBR and GPT, and the differences between system software, application software and utility software.
+
+Common Linux commands:
+Command               Purpose
+pwd                   Shows current directory
+ls	                  Lists files
+cd	                  Changes directory
+mkdir	                Creates directory
+touch	                Creates file
+cp	                  Copies files
+mv	                  Moves or renames files
+rm	                  Removes files
+whoami	              Displays current user
+hostname -I	          Displays IP address
+sudo adduser	        Creates a user
+sudo apt install	    Installs software
