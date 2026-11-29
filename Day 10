@@ -1,0 +1,34 @@
+Week 3 – AWS S3, Git, GitHub and Docker
+Day 10 – 13 July 2026 (Monday)
+Topic: Amazon S3 – Cloud Storage and Static Website Hosting
+
+Topics covered:
+
+I learned about Amazon S3 (Simple Storage Service), which is used to store and manage files in the cloud.
+
+I studied S3 buckets and objects and learned how to create buckets, upload files, download files, view objects and delete stored data.
+
+I explored bucket permissions and understood the difference between public and private access. I also learned about Block Public Access, bucket policies, properties and tags.
+
+I studied Object Versioning, which maintains multiple versions of stored files and helps recover previous versions when required.
+
+I also configured an S3 bucket for static website hosting and learned how to deploy HTML files and images using the S3 service.
+
+AWS S3 commands:
+Command	                        Use
+aws s3 ls                      	Lists all S3 buckets.
+aws s3 mb s3://BUCKET_NAME	    Creates a new S3 bucket.
+aws s3 rb s3://BUCKET_NAME    	Removes an empty S3 bucket.
+aws s3 cp	                      Copies files between local storage and S3.
+aws s3 mv	                      Moves files between locations.
+aws s3 rm	                      Deletes an object from S3.
+aws s3 sync	                    Synchronizes local folders with S3.
+
+S3 Versioning commands:
+Command	                                Use
+aws s3api put-bucket-versioning	        Enables or changes bucket versioning.
+aws s3api get-bucket-versioning        	Checks the bucket's versioning status.
+
+Static website hosting command:
+aws s3 website s3://BUCKET_NAME --index-document index.html
+Use: Configures the S3 bucket's static website index document.
