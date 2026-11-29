@@ -1,0 +1,33 @@
+Day 8 – 9 July 2026 (Thursday)
+Topic: AWS Account Creation, EC2 Instance and Nginx Deployment
+
+Topics covered:
+
+I created and configured an AWS account and explored Amazon EC2, which provides virtual servers in the cloud.
+
+I launched an Ubuntu EC2 instance and studied the instance creation process, including selecting an Amazon Machine Image (AMI), choosing an instance type and creating a Key Pair for secure access.
+
+I learned about Public IPv4 Address and Public DNS and how they are used to access cloud servers.
+
+I explored AWS Billing and Cost Management to understand resource usage and billing.
+
+I connected to the EC2 instance using AWS EC2 Instance Connect and SSH through Windows and Linux terminals. I also learned about SCP for secure file transfer.
+
+I installed and configured Nginx on the EC2 instance, hosted a webpage and accessed it using the instance's public IP address.
+
+SSH and key management commands:
+Command	                                        Use
+chmod 400 my-key.pem	                          Restricts access to the private key file.
+ssh -i my-key.pem ubuntu@PUBLIC_IP	            Establishes a secure SSH connection to the EC2 instance.
+
+SCP commands:
+Command                                                    	Use
+scp -i my-key.pem filename ubuntu@PUBLIC_IP:/path/	        Transfers a local file to the EC2 instance.
+scp -i my-key.pem ubuntu@PUBLIC_IP:/path/filename .	        Downloads a file from EC2 to the local computer.
+
+Website management commands:
+Command	                                        Use
+cd /var/www/html	                              Opens the default Nginx website directory.
+sudo nano index.html                          	Opens the webpage for editing.
+hostname -I                                    	Displays local system IP addresses.
+curl http://localhost	                          Checks the webpage locally.
