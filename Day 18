@@ -1,0 +1,17 @@
+Day 18 – 24 July 2026 (Friday)
+Topic: Final Project Review and Discussion
+
+Topics covered:
+
+I participated in a discussion and review of the projects covered during the Cloud Computing and DevOps training.
+
+We discussed the objectives, technologies used, implementation process and deployment methods of the practical projects completed during the training.
+
+The discussion included the following projects:
+1. File Manager Application: Reviewed file upload, download and delete functionality using Node.js, Express and Multer, along with Vercel deployment.
+2. Personal Portfolio Website: Discussed website development using HTML and hosting through the Apache web server.
+3. AWS S3 Website Hosting: Reviewed storing website files in S3 buckets and static website hosting.
+4. Docker Website Project: Discussed containerization and running sample websites using Docker.
+I also discussed the importance of integrating cloud services, Linux, GitHub, Docker and deployment platforms in real-world projects.
+
+The session helped me revise the concepts learned during training and understand how different technologies are used together to develop and deploy applications.
